@@ -4,7 +4,7 @@
 
 **专用版在全部 20 组中保持原路程**。与同轮重跑的原版比较，专用版平均节省 7.4% 的时间。若进一步限制近邻，平均耗时下降 9.4%，部分路线会变长。
 
-[演示文稿](ppt/CV-A1_HGS-CVRP.pptx)　[原版与首轮](docs/baseline.md)　[逐次记录](benchmarks/v2/runs.csv)　[结果汇总](benchmarks/v2/summary.csv)　[依赖来源](sources.md)
+[演示文稿](ppt/hgs-cvrp.pptx)　[原版与首轮](docs/baseline.md)　[逐次记录](benchmarks/v2/runs.csv)　[结果汇总](benchmarks/v2/summary.csv)　[依赖来源](sources.md)
 
 ## 方法
 
